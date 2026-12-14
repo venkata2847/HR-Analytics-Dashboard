@@ -1,0 +1,15 @@
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# macOS files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# VS Code workspace settings
+.vscode/
